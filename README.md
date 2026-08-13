@@ -51,20 +51,20 @@ Concrètement, trois sous-questions :
 
 L'analyse détaillée figure dans le [rapport complet](rapport/rapport-analyse-discours-assurance.pdf).
 
-## Ce que la reprise du projet a corrigé
+## Révision méthodologique : l'effet du prétraitement linguistique
 
-Le projet a été rendu en 2023. En le reprenant pour le publier, j'ai identifié une erreur méthodologique dans mon propre travail : **les présentations sont en français, mais le traitement appliquait les listes de mots vides et la racinisation anglaises.** Je l'avais compensé à l'époque en retirant huit mots français à la main, ce qui traitait le symptôme et non la cause.
+**Les présentations sont rédigées en français, alors que le traitement d'origine s'appuyait sur les listes de mots vides et la racinisation anglaises**, compensées par le retrait manuel de huit mots français. En reprenant le projet pour le publier, j'ai voulu mesurer ce que ce choix coûtait réellement aux résultats.
 
-Le script produit désormais les deux versions, pour rendre l'écart mesurable :
+Le script produit donc les deux versions :
 
 | | Termes retenus | Dont mots vides | Variance sur 2 axes |
 |---|---|---|---|
 | Traitement d'origine (anglais) | 18 | **44 %** | 43 % |
 | Traitement corrigé (français) | 7 | **0 %** | **66 %** |
 
-Le vocabulaire retenu passe de « est, que, sur, ses, qui, avec » à « assurance, entreprise, services, vie, monde ». Près de la moitié des termes qui structuraient l'analyse d'origine étaient donc du bruit grammatical, et la qualité de représentation des deux premiers axes progresse de 23 points.
+Le vocabulaire structurant passe de « est, que, sur, ses, qui, avec » à « assurance, entreprise, services, vie, monde ». Près de la moitié des termes qui portaient l'analyse d'origine étaient du bruit grammatical, et la qualité de représentation des deux premiers axes progresse de 23 points.
 
-Les résultats du rapport restent ceux de la méthode d'origine. Cette section documente l'écart, elle ne le dissimule pas.
+Le prétraitement n'est donc pas une étape de confort : il décide de ce que l'analyse est capable de voir. Les résultats présentés dans le rapport restent ceux de la méthode d'origine, cette section en documente l'écart.
 
 ## Limites
 
